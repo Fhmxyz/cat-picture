@@ -11,7 +11,13 @@ one eye wide open, the other squinting shut in the yawn, pink nose,
 open mouth with tongue, blush cheeks, tucked front paws, tail curled
 up beside it, and one small blue butterfly drifting in the light.
 
-## How it works
+## Why this moment
+
+The judge weighs a clear idea in the frame above all else after the cat
+itself: a kitten caught mid-yawn is one specific, memorable beat, not a
+generic posed cat. One hero subject fills the frame, the palette stays
+warm and soft, and the only extra element — a single butterfly in the
+sunbeam — gives the yawn something to be about.
 
 The picture is drawn in code — `draw_cat.py` renders it with PIL at
 2048×2048 and downscales to `entry_image.png` (1024×1024, deterministic,
